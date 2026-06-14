@@ -1,0 +1,7 @@
+{
+  "name": "shared-expense-app",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "npm --prefix backend run dev"
+  }
+}
